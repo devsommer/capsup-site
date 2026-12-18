@@ -1,0 +1,25 @@
+@font-face{font-family:Unbounded;font-weight:700;font-display:swap;src:url(unbounded-700.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(inter-400.woff2) format("woff2")}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(inter-600.woff2) format("woff2")}
+:root{color-scheme:light dark;--jaune:#FFD84D;--fond:#fff;--encre:#141414;--carte:#F5F5F0;--bord:#E3E3DC;--att:#5B5B5B;--bleu:#2340FF;--alerte:#C2410C;--ok:#0A8A52}
+@media (prefers-color-scheme:dark){:root{--fond:#101117;--encre:#F2F2EE;--carte:#1A1B23;--bord:#2B2C36;--att:#A8A8B0;--bleu:#7B8CFF;--alerte:#FF9A6B;--ok:#4FD39A}}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;font-size:1rem;background:var(--fond);color:var(--encre);line-height:1.6}
+header{background:var(--jaune);color:#141414;padding:14px max(20px,env(safe-area-inset-left))}
+header a{color:#141414;text-decoration:none;font-family:Unbounded,"Arial Black",Arial,sans-serif;font-weight:700;font-size:1.25rem;display:inline-flex;align-items:center;gap:10px;min-height:44px}
+header img{width:28px;height:28px;border-radius:7px}
+main{max-width:760px;margin:0 auto;padding:24px 20px 60px}
+h1,h2{font-family:Unbounded,"Arial Black",Arial,sans-serif;font-weight:700;line-height:1.2}
+h1{font-size:1.6rem}h2{font-size:1.15rem;margin-top:2rem}
+a{color:var(--bleu)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+nav{display:flex;gap:6px 18px;flex-wrap:wrap;margin:0 0 20px}nav a{display:inline-flex;align-items:center;min-height:44px}
+.tableau{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--bord);padding:8px;text-align:left;vertical-align:top}
+.carte{background:var(--carte);border:1px solid var(--bord);border-radius:18px;padding:20px;margin:16px 0}
+button{font:inherit;font-weight:600;border:0;border-radius:999px;min-height:48px;padding:12px 24px;background:var(--bleu);color:#fff;cursor:pointer}
+@media (prefers-color-scheme:dark){button{color:#101117}}
+button:disabled{opacity:.6;cursor:default}
+.att{color:var(--att)}.erreur{color:var(--alerte);font-weight:600}.succes{color:var(--ok);font-weight:600}
+footer{border-top:1px solid var(--bord);color:var(--att);font-size:.875rem;padding:20px;text-align:center}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
